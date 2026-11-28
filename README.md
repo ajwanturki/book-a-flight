@@ -67,3 +67,21 @@ Figures are available in the portfolio case study linked above.
 - **SQL table definitions:** Table definitions illustrate keys and relational constraints.
 
 - **SQL insertion example:** An insertion example and result grid illustrate sample customer records.
+
+<!-- PROJECT-GALLERY-START -->
+
+## Project Gallery
+
+### Flight Relational Schema
+
+![Flight Relational Schema](assets/flight-relational-schema.png)
+
+### Flight Sql Insert
+
+![Flight Sql Insert](assets/flight-sql-insert.png)
+
+### Flight Sql Tables
+
+![Flight Sql Tables](assets/flight-sql-tables.png)
+
+<!-- PROJECT-GALLERY-END -->
