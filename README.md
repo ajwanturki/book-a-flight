@@ -72,16 +72,26 @@ Figures are available in the portfolio case study linked above.
 
 ## Project Gallery
 
-### Flight Relational Schema
+### Relational schema
 
-![Flight Relational Schema](assets/flight-relational-schema.png)
+![Relational schema](assets/flight-relational-schema.png)
 
-### Flight Sql Insert
+The schema connects employees, flights, airlines, customers, bookings and reservations.
 
-![Flight Sql Insert](assets/flight-sql-insert.png)
+### SQL insertion example
 
-### Flight Sql Tables
+![SQL insertion example](assets/flight-sql-insert.png)
 
-![Flight Sql Tables](assets/flight-sql-tables.png)
+An insertion example and result grid illustrate sample customer records.
+
+### SQL table definitions
+
+![SQL table definitions](assets/flight-sql-tables.png)
+
+Table definitions illustrate keys and relational constraints.
 
 <!-- PROJECT-GALLERY-END -->
+
+
+<!-- PORTFOLIO-LINK -->
+[Read the full case study](https://ajwanturki.github.io/projects/book-a-flight.html)
